@@ -1,0 +1,33 @@
+{
+    "categories": [
+        {
+            "backgroundHighlighting": true,
+            "bookmarks": [
+                {
+                    "bookNumber": 670,
+                    "dateCreated": "2025-08-23 18:46:45",
+                    "dateModified": "2025-09-09 15:25:52",
+                    "description": "Arif 5 Căci a trecut destul timp în care ați făcut voia neamurilor, trăind în desfrânări şi în pofte, în beții, în ospețe, în chefuri și în slujbe idolești neîngăduite.\n\n\n",
+                    "endChapterNumber": 4,
+                    "endVerseNumber": 3,
+                    "isCommentPreceding": false,
+                    "isForRussianNumbering": false,
+                    "startChapterNumber": 4,
+                    "startVerseNumber": 3
+                },
+                {
+                    "bookNumber": 50,
+                    "dateCreated": "2022-12-11 13:01:55",
+                    "dateModified": "2022-12-11 13:01:55",
+                    "description": "Cu toate acestea, n-aţi avut încredere în DOMNUL, Dumnezeul vostru,",
+                    "endChapterNumber": 1,
+                    "endVerseNumber": 32,
+                    "isCommentPreceding": false,
+                    "isForRussianNumbering": false,
+                    "startChapterNumber": 1,
+                    "startVerseNumber": 32
+                }
+            ]
+        }
+    ]
+}

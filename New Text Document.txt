@@ -1,0 +1,5 @@
+Acesta este un test alkfgj sdölfkg jsdölfg jsdflk gAcesta este linkul youtube al unei transmisiuni: https://youtu.be/GaExWc1lt_ESunt curios cum functioneaza si cum este afisat acest text avand in vedere ca este un text destul de lung.Acesta este al treilea anunt.Acesta este al patrulea anunt pe care il scriu aici.
+
+Iar acesta este ultimul anunt pe care il scriu aici. 
+Sa vedem cum este afisat daca textul este atat de lung si cu alte caractere.
+Aici am dat o data ENTER

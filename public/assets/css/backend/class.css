@@ -1,0 +1,36 @@
+.Text_important { color: #14c257 !important; text-decoration: italic !important; font-style: italic !important; font-weight: 600 !important; font-family: inherit !important; }
+.Text_important::before { content: ""; }
+.Text_important::after { content: ""; }
+
+.menge { color: #5d54e3 !important; text-decoration: none !important; font-style: normal !important; font-weight: 400 !important; font-family: inherit !important; }
+.menge::before { content: ""; }
+.menge::after { content: ""; }
+
+.old-vers { color: #a5ab4f !important; text-decoration: none !important; font-style: normal !important; font-weight: 400 !important; font-family: inherit !important; }
+.old-vers::before { content: ""; }
+.old-vers::after { content: ""; }
+
+.Text_important { color: #ff00ff; text-decoration: none; font-style: normal; font-weight: 400; font-family: inherit; }
+.Text_important::before { content: ""; }
+.Text_important::after { content: ""; }
+
+.Sinonim { color: #f41010 !important; text-decoration: italic !important; font-style: italic !important; font-weight: 400 !important; font-family: inherit !important; }
+.Sinonim::before { content: "("; }
+.Sinonim::after { content: ")"; }
+
+.Cuvant_adaugat { color: #408080 !important; text-decoration: none !important; font-style: normal !important; font-weight: 400 !important; font-family: inherit !important; }
+.Cuvant_adaugat::before { content: ""; }
+.Cuvant_adaugat::after { content: ""; }
+
+.Referinta { color: #054f99 !important; text-decoration: none !important; font-style: normal !important; font-weight: 400 !important; font-family: inherit !important; }
+.Referinta::before { content: ""; }
+.Referinta::after { content: ""; }
+
+.Clasa_Test { color: #000000 !important; text-decoration: none !important; font-style: normal !important; font-weight: 400 !important; font-family: inherit !important; }
+.Clasa_Test::before { content: ""; }
+.Clasa_Test::after { content: ""; }
+
+.demo { color: #b26666; text-decoration: italic; font-style: italic; font-weight: 600; font-family: "Young Serif"; }
+.demo::before { content: ""; }
+.demo::after { content: ""; }
+

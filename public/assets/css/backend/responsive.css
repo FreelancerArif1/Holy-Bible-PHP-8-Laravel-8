@@ -1,0 +1,53 @@
+@media (max-width: 991px) {
+    .mobiledate {
+        color: #fff;
+        background: #000000;
+        padding: 10px 0px;
+    }
+
+    .sb-nav-fixed #layoutSidenav #layoutSidenav_nav {
+        width: 225px;
+    }
+
+    .sb-nav-fixed #layoutSidenav #layoutSidenav_content {
+        padding-left: 220px;
+    }
+
+    #dashboard_info .info {
+        padding: 20px 10px;
+        margin-bottom: 20px;
+    }
+
+    .verselisttable {
+        display: none;
+    }
+
+    .verselistparagraph {
+        display: block;
+    }
+
+    #dataTable_processing input[type="color"] {
+        width: 50px;
+        height: 30px"
+
+    }
+}
+
+@media (min-width: 992px) {
+    .verselisttable {
+        display: block;
+    }
+
+    .verselistparagraph {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1280px) {
+    .note-toolbar {
+        position: absolute !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        z-index: 99999 !important;
+    }
+}

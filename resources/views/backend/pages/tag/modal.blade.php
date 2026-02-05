@@ -1,0 +1,129 @@
+<!-- Modal -->
+<div class="modal fade" id="createTagModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <form id="createClasseForm" action="{{ route('admin.tag.store') }}" method="post"
+                enctype="multipart/form-data">
+                @csrf
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Add Class</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true"><i class="fa-solid fa-xmark"></i></span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="server_side_error" role="alert">
+                            </div>
+                        </div>
+                        <div class="col-sm-12 tab-content" id="v-pills-tabContent">
+                            <div class="step step_1 tab-pane fade show active">
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label">Select Theme <span
+                                            class="text-danger">*</span></label>
+                                    <div class="col-sm-9">
+                                        <select name="theme_id" class="form-control" required>
+                                            @foreach ($themse as $theme)
+                                                <option value="{{ $theme->id }}">{{ $theme->title }}</option>
+                                            @endforeach
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label">Tag <span
+                                            class="text-danger">*</span></label>
+                                    <div class="col-sm-9">
+                                        <input type="text" name="tag" value="p" readonly
+                                            placeholder="Tag name" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label">Font Family</label>
+                                    <div class="col-sm-9">
+                                        <select name="font_family" class="form-control" id="font_family">
+                                            <option value="">None</option>
+                                            <option value="Young Serif">Young Serif</option>
+                                            <option value="Poppins">Poppins</option>
+                                            <option value="Playfair Display">Playfair Display</option>
+                                        </select>
+
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label">Font Color </label>
+                                    <div class="col-sm-9">
+                                        <input type="color" name="font_color" placeholder="Font Color"
+                                            title="Font Color">
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label"> Font Style</label>
+                                    <div class="col-sm-9">
+                                        <select name="font_style" class="form-control" id="font_style">
+                                            <option value="">None</option>
+                                            <option value="italic">italic</option>
+                                            <option value="bold">bold</option>
+                                            <option value="underline">underline</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label">Before</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" name="before_bracket" placeholder="Before"
+                                            class="form-control">
+                                    </div>
+                                </div>
+                                <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label">After</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" name="after_bracket" placeholder="After"
+                                            class="form-control">
+                                    </div>
+                                </div>
+
+                                {{-- <div class="form-group row">
+                                    <label for="" class="col-sm-3 col-form-label"> Status<span class="text-danger">*</span></label>
+                                    <div class="col-sm-9">
+                                        <select name="status" class="form-control" id="button_status">
+                                            <option value="1">Active</option>
+                                            <option value="2">Inactive</option>
+                                        </select>
+                                    </div>
+                                </div> --}}
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="modal-footer">
+                    <div class="d-block step_btn step_btn_1">
+                        <button type="submit" id="createTagBtn" class="btn btn-primary "
+                            data-check-area="step_2">Add</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+{{-- edit modal  --}}
+<div class="modal fade" id="editModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+
+        </div>
+    </div>
+</div>
